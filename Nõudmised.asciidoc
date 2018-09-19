@@ -10,6 +10,14 @@
 * Ideaalis võiks asja installimine käia cdn-i kaudu. Võiks olla scripti tõmbav script.
 * Versioneerimine.
 
+## Kraapija (Python, nt Scrapy)
+Eraldiseisev süsteem adapterist. Vaja toodete kataloogi saamiseks. Praegune lahendus backendi baasil, kuid uue frontend lahenduse puhul andmebaasile ligi ei saa.
+Kraapija on fikseeritud mingile veebipoele.
+Peab suutma regulaarselt käivituda (mingi schedule). Cronjob
+Peab lehelt kätte saama kõik olulise info (esialgu nt toodete veebilehed, edaspidi nimi, pilt, maksumus).
+Antakse ette mingi start url, parsitakse DOM ära, saadakse kätte kõik lingid, käiakse mööda neid linke ning talletatakse info lehtedelt mis vastavad kindlatele tingimustele (nt teame toote lehe layouti, tunneme mingi pildiklassi järgi ära jne). Järgmisel sammul hakkame sellelt lehelt otsima vajalikku infot ning salvestame selle andmebaasi (MongoDB).
+
+
 ## Mittefunktsionaalsed nõudmised
 * Peab olema javascriptis kirjutatud.
 * Kraapija peab olema Pythonis kirjutatud.
