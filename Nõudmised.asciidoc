@@ -1,0 +1,33 @@
+## Funktsionaalsed nõudmised
+* Peaks suutma kuvada sisestatud veebilehel ettenähtud kohta soovituste plokki (mingi <div> täis soovitusi). Kuvatud peavad saama vähemalt toote pilt, nimi ja väärtus. Tootel klikkamine peaks viima toote leheni.
+* Peab suutma suhelda STACCi soovituste APIga, seejuures peavad olema vastavad handlerid..
+* On vaja lahendada suhtlus eventidega, soovituste saamisega, logidega. Peab kinni püüdma eventid, mida kasutaja veebilehel teeb - kasutaja läheb toote lehele (payload toote info, kasutaja id, veebipood), kasutaja on lisanud toote lehel toote ostukorvi, kasutaja on sooritanud ostu, kasutaja teeb päringu (toote otsimine mingite märksõnade abil, (selle põhjal tahetakse edaspidi soovitusi teha)). Need sündmused peaksid jõudma API endpointidesse.
+* Logimine - vigade logimine, erinevad vigade levelid.
+* Peame soovitused saama kätte ning kuvama need veebipoe lehel. Tuleb json kujul list toodetest (toote nimi, pilt, hind).
+* Adminil peaks olema eraldi javascripti jupike kus on võimalik adapter disable’ida mingi valikuga, nt API päringuga ja kasutaja jaoks cookie’dega. (vajab veel eraldi selgitamist).
+* Deliveritud js tükike peab olema minimeeritud ja obfuscate’itud.
+* Kood võiks olla testitud.
+* Ideaalis võiks asja installimine käia cdn-i kaudu. Võiks olla scripti tõmbav script.
+* Versioneerimine.
+
+## Mittefunktsionaalsed nõudmised
+* Peab olema javascriptis kirjutatud.
+* Kraapija peab olema Pythonis kirjutatud.
+* Accessibility - Alt-tagid, piltide kirjeldused. Mõõdetavus nt wcag AA vms (???)
+* Responsive design - mõõdetavus et nt igal tootel igal laiusel nii palju piksleid enda jaoks laiuseks (??)
+* Adaptability - Sobib vähemalt pooltele veebipoodidele.
+* Auditability - kriitilised asjad logitud
+* Deployment - mõõdetavus - saab mingi ajaga ära installida vms või siis mingi arv inimesi saavad hakkama
+* Documentation - installimine kindlasti dokumenteeritud, docstringi baasil
+* Escrow/open source - source code peab olema open source ja üleval veebis.
+* Fault tolerance - kui juhtub midagi ja backendist ei tule õige data, siis on javascriptis kontroll: näiteks ei näita üldse seda. Kindlasti ei tohi hanguda terve leht meie koodi pärast.
+* Legal and licensing - vajalik aga täpsustamisel
+* Interoperability - peab töötama ka siis kui backend muutub, suht üldine lahendus, ei 
+* Maintainability - konfimine on piisavalt kerge ja mitte võtma liiga palju aega. (kui veebipoe frontend nt muutub). Peab olema mingi constructor, saab anda nt kindlad selectorid ette eventide jaoks.
+* Performance - 3sek until timeout, info kättesaamine ja kuvamine peab toimuma 3(4?)seki jooksul. Lehe laadimiskiirus ei tohi aeglustuda meie pärast. Kraapimine ? umbe s 4h - 10k toodet
+* Platform compatibility -  peaks töötama igas brauseris
+* Reusability
+* Privacy - kraapimisega tuleb sisse.
+* Scalability
+* Throughput - peab suutma samaaegselt töödelda viit eventi
+* Integration w/ API - api urlist peab piisama et saaks suhelda
