@@ -1,14 +1,10 @@
 ## Funktsionaalsed nõudmised
 * Peaks suutma kuvada sisestatud veebilehel ettenähtud kohta soovituste plokki (mingi <div> täis soovitusi). Kuvatud peavad saama vähemalt toote pilt, nimi ja väärtus. Tootel klikkamine peaks viima toote leheni.
-* Peab suutma suhelda STACCi soovituste APIga, seejuures peavad olema vastavad handlerid..
 * On vaja lahendada suhtlus eventidega, soovituste saamisega, logidega. Peab kinni püüdma eventid, mida kasutaja veebilehel teeb - kasutaja läheb toote lehele (payload toote info, kasutaja id, veebipood), kasutaja on lisanud toote lehel toote ostukorvi, kasutaja on sooritanud ostu, kasutaja teeb päringu (toote otsimine mingite märksõnade abil, (selle põhjal tahetakse edaspidi soovitusi teha)). Need sündmused peaksid jõudma API endpointidesse.
+* Peab suutma suhelda STACCi soovituste APIga, seejuures peavad olema vastavad handlerid.
 * Logimine - vigade logimine, erinevad vigade levelid.
-* Peame soovitused saama kätte ning kuvama need veebipoe lehel. Tuleb json kujul list toodetest (toote nimi, pilt, hind).
-* Adminil peaks olema eraldi javascripti jupike kus on võimalik adapter disable’ida mingi valikuga, nt API päringuga ja kasutaja jaoks cookie’dega. (vajab veel eraldi selgitamist).
-* Deliveritud js tükike peab olema minimeeritud ja obfuscate’itud.
-* Kood võiks olla testitud.
-* Ideaalis võiks asja installimine käia cdn-i kaudu. Võiks olla scripti tõmbav script.
-* Versioneerimine.
+* Adminil peaks olema eraldi javascripti jupike kus on võimalik adapter disable’ida mingi valikuga, nt API päringuga ja kasutaja jaoks cookie’dega.
+* Kui server ei vasta, siis saatmisel olev event pannakse järjekorda ning ühenduse taasloomisel üritatakse saata
 
 ## Kraapija (Python, nt Scrapy)
 Eraldiseisev süsteem adapterist. Vaja toodete kataloogi saamiseks. Praegune lahendus backendi baasil, kuid uue frontend lahenduse puhul andmebaasile ligi ei saa.
@@ -19,23 +15,22 @@ Antakse ette mingi start url, parsitakse DOM ära, saadakse kätte kõik lingid,
 
 
 ## Mittefunktsionaalsed nõudmised
-* Peab olema javascriptis kirjutatud.
+* Kood, mis lõpuks on kliendi serveris, peab olema minimeeritud ja obfuscate’itud.
+* Kood peab olema testitud.
+* Adapteri osa peab olema javascriptis kirjutatud.
 * Kraapija peab olema Pythonis kirjutatud.
-* Accessibility - Alt-tagid, piltide kirjeldused. Mõõdetavus nt wcag AA vms (???)
-* Responsive design - mõõdetavus et nt igal tootel igal laiusel nii palju piksleid enda jaoks laiuseks (??)
+* Versioneerimine
+* Accessibility - WCAG 2.0
+* Responsive design - mõõdetavus et nt igal tootel igal võimalikul laiusel vähemalt laius 150px, et oleks mugav tootele klikkida
 * Adaptability - Sobib vähemalt pooltele veebipoodidele.
-* Auditability - kriitilised asjad logitud
-* Deployment - mõõdetavus - saab mingi ajaga ära installida vms või siis mingi arv inimesi saavad hakkama
+* Auditability - vähemalt kõik errorid logitud
+* Deployment - saab alla 5min ära installida
 * Documentation - installimine kindlasti dokumenteeritud, docstringi baasil
 * Escrow/open source - source code peab olema open source ja üleval veebis.
 * Fault tolerance - kui juhtub midagi ja backendist ei tule õige data, siis on javascriptis kontroll: näiteks ei näita üldse seda. Kindlasti ei tohi hanguda terve leht meie koodi pärast.
-* Legal and licensing - vajalik aga täpsustamisel
-* Interoperability - peab töötama ka siis kui backend muutub, suht üldine lahendus, ei 
-* Maintainability - konfimine on piisavalt kerge ja mitte võtma liiga palju aega. (kui veebipoe frontend nt muutub). Peab olema mingi constructor, saab anda nt kindlad selectorid ette eventide jaoks.
-* Performance - 3sek until timeout, info kättesaamine ja kuvamine peab toimuma 3(4?)seki jooksul. Lehe laadimiskiirus ei tohi aeglustuda meie pärast. Kraapimine ? umbe s 4h - 10k toodet
-* Platform compatibility -  peaks töötama igas brauseris
-* Reusability
-* Privacy - kraapimisega tuleb sisse.
-* Scalability
+* Interoperability - peab töötama ka siis kui backend muutub
+* Maintainability - konfimine ei võta üle 5min (välja arvatud aeg, mis kulub enda poest kõigi vajalike selectorite leidmiseks).
+* Performance - Info kättesaamine ja kuvamine peab toimuma 3 seki jooksul. Lehe laadimiskiirus ei tohi aeglustuda meie pärast. Kraapima umbes 4 tunniga 10k toodet
+* Platform compatibility -  peaks töötama 90% brauserites
 * Throughput - peab suutma samaaegselt töödelda viit eventi
-* Integration w/ API - api urlist peab piisama et saaks suhelda
+* Integration w/ API - api urlist peab piisama, et saaks suhelda serveriga ja saata/kätte saada infot
