@@ -1,11 +1,14 @@
 ## Funktsionaalsed nõudmised
-* Peaks suutma kuvada sisestatud veebilehel ettenähtud kohta soovituste plokki (mingi <div> täis soovitusi). Kuvatud peavad saama vähemalt toote pilt, nimi ja väärtus. Tootel klikkamine peaks viima toote leheni.
-* On vaja lahendada suhtlus eventidega, soovituste saamisega, logidega. Peab kinni püüdma eventid, mida kasutaja veebilehel teeb - kasutaja läheb toote lehele (payload toote info, kasutaja id, veebipood), kasutaja on lisanud toote lehel toote ostukorvi, kasutaja on sooritanud ostu, kasutaja teeb päringu (toote otsimine mingite märksõnade abil, (selle põhjal tahetakse edaspidi soovitusi teha)). Need sündmused peaksid jõudma API endpointidesse.
+* Peaks suutma kuvada sisestatud veebilehel ettenähtud kohta soovituste plokki (mingi \<div\> täis soovitusi). Kuvatud peavad saama vähemalt toote pilt, nimi ja väärtus. Tootel klikkamine peaks viima toote leheni.  
+(https://github.com/stacc-dasso/Javascript-Adapter/issues/13)
+* On vaja lahendada suhtlus eventidega, soovituste saamisega, logidega. Peab kinni püüdma eventid, mida kasutaja veebilehel teeb - kasutaja läheb toote lehele (payload toote info, kasutaja id, veebipood), kasutaja on lisanud toote lehel toote ostukorvi, kasutaja on sooritanud ostu, kasutaja teeb päringu (toote otsimine mingite märksõnade abil, (selle põhjal tahetakse edaspidi soovitusi teha)). Need sündmused peaksid jõudma API endpointidesse.  
+(https://github.com/stacc-dasso/Javascript-Adapter/issues/11)
 * Peab suutma suhelda STACCi soovituste APIga, seejuures peavad olema vastavad handlerid.
 * STACCi töötaja peab saama koodi konfigureerida kindla kliendi vajaduste ja veebilehe ülesehituse järgi.
 * Logimine - vigade logimine, erinevad vigade levelid.
 * Adminil peaks olema eraldi javascripti jupike kus on võimalik adapter disable’ida mingi valikuga, nt API päringuga ja kasutaja jaoks cookie’dega.
-* Admin saab väikse personaalse koodijupi enda veebilehe koodi panna ning skript ise tõmbab kõik muu vajaliku
+* Admin saab väikse personaalse koodijupi enda veebilehe koodi panna ning skript ise tõmbab kõik muu vajaliku  
+(https://github.com/stacc-dasso/Javascript-Adapter/issues/7)
 * Kui server ei vasta, siis saatmisel olev event pannakse järjekorda ning ühenduse taasloomisel üritatakse saata
 
 ## Kraapija (Python, nt Scrapy)
@@ -13,7 +16,10 @@ Eraldiseisev süsteem adapterist. Vaja toodete kataloogi saamiseks. Praegune lah
 Kraapija on fikseeritud mingile veebipoele.
 Peab suutma regulaarselt käivituda (mingi schedule). Cronjob
 Peab lehelt kätte saama kõik olulise info (esialgu nt toodete veebilehed, edaspidi nimi, pilt, maksumus).
-Antakse ette mingi start url, parsitakse DOM ära, saadakse kätte kõik lingid, käiakse mööda neid linke ning talletatakse info lehtedelt mis vastavad kindlatele tingimustele (nt teame toote lehe layouti, tunneme mingi pildiklassi järgi ära jne). Järgmisel sammul hakkame sellelt lehelt otsima vajalikku infot ning salvestame selle andmebaasi (MongoDB).
+Antakse ette mingi start url, parsitakse DOM ära, saadakse kätte kõik lingid, käiakse mööda neid linke ning talletatakse info lehtedelt mis vastavad kindlatele tingimustele (nt teame toote lehe layouti, tunneme mingi pildiklassi järgi ära jne). Järgmisel sammul hakkame sellelt lehelt otsima vajalikku infot ning salvestame selle andmebaasi (MongoDB).  
+https://github.com/stacc-dasso/Javascript-Adapter/issues/8  
+https://github.com/stacc-dasso/Javascript-Adapter/issues/9  
+https://github.com/stacc-dasso/Javascript-Adapter/issues/10  
 
 
 ## Mittefunktsionaalsed nõudmised
