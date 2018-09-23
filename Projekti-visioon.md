@@ -8,7 +8,7 @@ Kuna lahendus on ainult front end baasil, siis saaks seda kasutada igas veebipoe
 Kasutajaid on mitu:
 * Veebipoe haldaja, kes installib soovituste süsteemi ning kasutab seda enda lehel. Veebipood saab kasu kui kasutaja ostab mingi toote kuna süsteem tegi talle sobiva soovituse.
 * Veebipoe kliendid. Neile soovitatakse nende käitumise põhjal tooteid.
-* STACC. Müüvad veebipoele soovitamise teenuse, näitavad seejärel soovitusi ja teenivad selle eest mingi protsendi müügist.
+* STACC. Müüvad veebipoele soovitamise teenuse, näitavad seejärel soovitusi ja teenivad selle eest mingi protsendi müügist. Peab konfigureerima koodi kindla kliendi jaoks.
 
 ## Mis tüüpi süsteemiga on tegu ning mida saavad selle kasutajad sellega saavutada?
 Web frontend, API adapter.
