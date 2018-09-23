@@ -1,8 +1,10 @@
 ## Rollid
-* Rodion
-* Mark
-* Karl
-* Liina
+Enamjaolt tahaksime kõik proovida kõike. Unit testid kirjutame enda koodile ise, kui vahepeal tahaks teha ka code review'd ja manuaalset testimist üksteisele. Kuna projekt koosneb kahest osast- Pythonis web scraper ja Javascriptis API adapter, siis hetkel on mõlema jaoks kahesed tiimid loodud. Arvatavasti on küll Pythoni osa vähem mahukas ning mingi hetk lähme kõik javascripti osa peale üle.
+
+* Rodion - Python
+* Mark - Python
+* Karl - javascript
+* Liina - javascript
 
 ## Kommunikatsioon
 Slack, võibolla videokoosolekud, paar korda kuus vajadusel kokkusaamine.  
