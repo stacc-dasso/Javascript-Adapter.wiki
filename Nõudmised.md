@@ -5,7 +5,8 @@
 (https://github.com/stacc-dasso/Javascript-Adapter/issues/11)
 * Peab suutma suhelda STACCi soovituste APIga, seejuures peavad olema vastavad handlerid.
 * STACCi töötaja peab saama koodi konfigureerida kindla kliendi vajaduste ja veebilehe ülesehituse järgi.
-* Logimine - vigade logimine, erinevad vigade levelid.
+* Logimine - vigade logimine, erinevad vigade levelid.  
+(https://github.com/stacc-dasso/Javascript-Adapter/issues/16)
 * Adminil peaks olema eraldi javascripti jupike kus on võimalik adapter disable’ida mingi valikuga, nt API päringuga ja kasutaja jaoks cookie’dega.
 * Admin saab väikse personaalse koodijupi enda veebilehe koodi panna ning skript ise tõmbab kõik muu vajaliku  
 (https://github.com/stacc-dasso/Javascript-Adapter/issues/7)
