@@ -1,17 +1,17 @@
 ## Funktsionaalsed nõudmised
-* Peaks suutma kuvada sisestatud veebilehel ettenähtud kohta soovituste plokki (mingi \<div\> täis soovitusi). Kuvatud peavad saama vähemalt toote pilt, nimi ja väärtus. Tootel klikkamine peaks viima toote leheni.  
+* Adapter peaks suutma kuvada sisestatud veebilehel ettenähtud kohta soovituste plokki (mingi \<div\> täis soovitusi). Kuvatud peavad saama vähemalt toote pilt, nimi ja väärtus. Tootel klikkamine peaks viima toote leheni.  
 (https://github.com/stacc-dasso/Javascript-Adapter/issues/13)
 * On vaja lahendada suhtlus eventidega, soovituste saamisega, logidega. Peab kinni püüdma eventid, mida kasutaja veebilehel teeb - kasutaja läheb toote lehele (payload toote info, kasutaja id, veebipood), kasutaja on lisanud toote lehel toote ostukorvi, kasutaja on sooritanud ostu, kasutaja teeb päringu (toote otsimine mingite märksõnade abil, (selle põhjal tahetakse edaspidi soovitusi teha)). Need sündmused peaksid jõudma API endpointidesse.  
 [UC1](https://github.com/stacc-dasso/Javascript-Adapter/wiki/UC1:-S%C3%BCndmuse-k%C3%A4sitlemine-ja-APIsse-saatmine)  
 (https://github.com/stacc-dasso/Javascript-Adapter/issues/11)
-* Peab suutma suhelda STACCi soovituste APIga, seejuures peavad olema vastavad handlerid. [UC1](https://github.com/stacc-dasso/Javascript-Adapter/wiki/UC1:-S%C3%BCndmuse-k%C3%A4sitlemine-ja-APIsse-saatmine)  
+* Adapter peab suutma suhelda STACCi soovituste APIga, seejuures peavad olema vastavad handlerid. [UC1](https://github.com/stacc-dasso/Javascript-Adapter/wiki/UC1:-S%C3%BCndmuse-k%C3%A4sitlemine-ja-APIsse-saatmine)  
 * STACCi töötaja peab saama koodi konfigureerida kindla kliendi vajaduste ja veebilehe ülesehituse järgi.
 * Logimine - vigade logimine, erinevad vigade levelid.  
 (https://github.com/stacc-dasso/Javascript-Adapter/issues/16)
 * Adminil peaks olema eraldi javascripti jupike kus on võimalik adapter disable’ida mingi valikuga, nt API päringuga ja kasutaja jaoks cookie’dega.
-* Admin saab väikse personaalse koodijupi enda veebilehe koodi panna ning skript ise tõmbab kõik muu vajaliku  
+* Veebipoe admin saab väikse personaalse koodijupi enda veebilehe koodi panna ning skript ise tõmbab kõik muu vajaliku  
 (https://github.com/stacc-dasso/Javascript-Adapter/issues/7)
-* Kui server ei vasta, siis saatmisel olev event pannakse järjekorda ning ühenduse taasloomisel üritatakse saata [UC1](https://github.com/stacc-dasso/Javascript-Adapter/wiki/UC1:-S%C3%BCndmuse-k%C3%A4sitlemine-ja-APIsse-saatmine)  
+* Kui päringu API-sse saatmisel API ei vasta, siis saatmisel olev sündmus pannakse järjekorda ning ühenduse taasloomisel üritatakse see ära saata [UC1](https://github.com/stacc-dasso/Javascript-Adapter/wiki/UC1:-S%C3%BCndmuse-k%C3%A4sitlemine-ja-APIsse-saatmine)  
 
 ## Kraapija (Python, nt Scrapy)
 Eraldiseisev süsteem adapterist. Vaja toodete kataloogi saamiseks. Praegune lahendus backendi baasil, kuid uue frontend lahenduse puhul andmebaasile ligi ei saa.
