@@ -21,8 +21,11 @@ Peab lehelt kätte saama kõik olulise info (esialgu nt toodete veebilehed, edas
 Antakse ette mingi start url, parsitakse DOM ära, saadakse kätte kõik lingid, käiakse mööda neid linke ning talletatakse info lehtedelt mis vastavad kindlatele tingimustele (nt teame toote lehe layouti, tunneme mingi pildiklassi järgi ära jne). Järgmisel sammul hakkame sellelt lehelt otsima vajalikku infot ning salvestame selle andmebaasi (MongoDB).  
 https://github.com/stacc-dasso/Javascript-Adapter/issues/8  
 https://github.com/stacc-dasso/Javascript-Adapter/issues/9  
-https://github.com/stacc-dasso/Javascript-Adapter/issues/10  
+https://github.com/stacc-dasso/Javascript-Adapter/issues/10 
 
+* Scraper should be able to parse all products that are placed on a Magento shop.
+* Scraper should be able to recursively find and follow all needed links which are leading to the certain product page.
+* Scraper should be able to save update all parsed products to the DB and update existing data if needed. 
 
 ## Mittefunktsionaalsed nõudmised
 * Kood, mis lõpuks on kliendi serveris, peab olema minimeeritud ja obfuscate’itud.
