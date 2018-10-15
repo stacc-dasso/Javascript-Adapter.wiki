@@ -22,5 +22,5 @@ Scraped data saving to MongoDB
 Documentation improvement
 
 ### Existing bugs that will be fixed in next iterations
-* Some product prices are not parsed correctly, as some products don't have one fixed price on their page (7 out of 106). For instance, [this product](http://local.magento/home-decor/bed-bath/pillow-and-throw-set.html) has range of prices and [this product](http://local.magento/accessories/jewelry/silver-desert-necklace.html) doesn't have price at all (it can be viewed after it has been added to cart).
+* Some product prices are not parsed correctly, as some products (7 out of 106) don't have one fixed price on their page. For instance, [this product](http://local.magento/home-decor/bed-bath/pillow-and-throw-set.html) has range of prices and [this product](http://local.magento/accessories/jewelry/silver-desert-necklace.html) doesn't have price at all (it can be viewed after it has been added to cart).
 * Currently there are not so many products in shop database, so if we take any particular category, all products from this category will be displayed on 1 page. Page limit is 36 items. So if there are 37+ products in one category, items on the next pages besides the first one will be ignored by scraper.
