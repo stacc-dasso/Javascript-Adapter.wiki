@@ -14,7 +14,8 @@ Class for saving scraped information to database. Will be implemented in 3rd ite
 Some basic scapy settings. Will also contain DB connection data in 3rd iteration.
 
 ### Using manual
-In project root folder run `scrapy crawl magento`  
+* Install scrapy library
+* In project root folder run `scrapy crawl magento`  
 To save data to .csv file run `scrapy crawl magento -o items.csv -t csv`
 	
 ### Major plans for next iteration
