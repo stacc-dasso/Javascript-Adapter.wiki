@@ -17,6 +17,12 @@ Some basic scapy settings. Will also contain DB connection data in 3rd iteration
 * Install scrapy library
 * In project root folder run `scrapy crawl magento`  
 To save data to .csv file run `scrapy crawl magento -o items.csv -t csv`
+
+### Installing MongoDB
+* Get MongoDB database - https://www.mongodb.com/
+* Create database and log directories
+* Start your MongoDB database. To start MongoDB, invoke mongod.exe
+* Connect to MongoDB. "C:\Program Files\MongoDB\Server\4.0\bin\mongo.exe"
 	
 ### Major plans for next iteration
 Scraped data saving to MongoDB
