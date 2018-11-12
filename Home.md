@@ -16,3 +16,8 @@ Meetings with customer:
 [Release notes](https://github.com/stacc-dasso/Javascript-Adapter/wiki/2.iteratsiooni-versioonim%C3%A4rkmed)  
 [Other info](https://github.com/stacc-dasso/Javascript-Adapter/wiki/Iteration-2-info)  
 ***
+### 3. iteratsioon
+Meetings with customer:
+* 23.10 3h
+
+[Release notes](https://github.com/stacc-dasso/Javascript-Adapter/wiki/Iteration-3-release-notes)
