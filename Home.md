@@ -20,4 +20,4 @@ Meetings with customer:
 Meetings with customer:
 * 23.10 3h
 
-[Release notes](https://github.com/stacc-dasso/Javascript-Adapter/wiki/Iteration-3-release-notes)
+[Release notes](https://github.com/stacc-dasso/Javascript-Adapter/wiki/3.-iteratsiooni-versioonim%C3%A4rkmed)
