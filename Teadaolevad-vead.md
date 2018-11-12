@@ -1,0 +1,1 @@
+* Kui üritada toodet lisada ostukorvi ning see ei õnnestu (nt kui on vaja valida toote suurus või värv ning seda ei ole veel tehtud) siis sündmus saadetakse siiski APIsse.
