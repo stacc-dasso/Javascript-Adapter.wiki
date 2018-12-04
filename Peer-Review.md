@@ -13,13 +13,13 @@ Installation guide is very simple and understandable, difficult to make a mistak
 ### Functional Requirements
 
 ### The extension shall show a message to the user upon successful installation.
-[![Img 1](img/1.png)](img/1.png)  
+[![Img 1](img/1.PNG)](img/1.PNG)  
 
 
 Message is shown.  
 
 ### As a web store admin, I shall be able to establish a link to STACC’s recommender system from an admin panel by specifying an API key and shop ID.
-[![Img 2](img/2.png)](img/2.png)  
+[![Img 2](img/2.PNG)](img/2.PNG)  
 
 
 Connection is established.  
