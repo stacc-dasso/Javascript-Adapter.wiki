@@ -21,6 +21,7 @@ Meetings with customer:
 * 23.10 3h
 
 [Release notes](https://github.com/stacc-dasso/Javascript-Adapter/wiki/3.-iteratsiooni-versioonim%C3%A4rkmed)
+***
 ### Peer review
 [Peer Review](https://github.com/stacc-dasso/Javascript-Adapter/wiki/Peer-Review)  
 [Repsonse](https://github.com/stacc-dasso/Javascript-Adapter/wiki/Peer-Review-Response)
