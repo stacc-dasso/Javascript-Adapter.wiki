@@ -24,4 +24,4 @@ Meetings with customer:
 ***
 ### Peer review
 [Peer Review](https://github.com/stacc-dasso/Javascript-Adapter/wiki/Peer-Review)  
-[Repsonse](https://github.com/stacc-dasso/Javascript-Adapter/wiki/Peer-Review-Response)
+[Response](https://github.com/stacc-dasso/Javascript-Adapter/wiki/Peer-Review-Response)
