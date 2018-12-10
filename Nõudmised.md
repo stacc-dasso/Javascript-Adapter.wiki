@@ -34,18 +34,18 @@ https://github.com/stacc-dasso/Javascript-Adapter/issues/10
 * Kood peab olema testitud.
 * Adapteri osa peab olema javascriptis kirjutatud.
 * Kraapija peab olema Pythonis kirjutatud.
-* Versioneerimine
-* Accessibility - WCAG 2.0
+* ~~Versioneerimine~~
+* ~~Accessibility - WCAG 2.0~~
 * Responsive design - mõõdetavus et nt igal tootel igal võimalikul laiusel vähemalt laius 150px, et oleks mugav tootele klikkida
-* Adaptability - Sobib vähemalt pooltele veebipoodidele.
-* Auditability - vähemalt kõik errorid logitud
-* Deployment - saab alla 5min ära installida
+* ~~Adaptability - Sobib vähemalt pooltele veebipoodidele.~~
+* ~~Auditability - vähemalt kõik errorid logitud~~
+* ~~Deployment - saab alla 5min ära installida~~
 * Documentation - installimine kindlasti dokumenteeritud, docstringi baasil
 * Escrow/open source - source code peab olema open source ja üleval veebis.
 * Fault tolerance - kui juhtub midagi ja backendist ei tule õige data, siis on javascriptis kontroll: näiteks ei näita üldse seda. Kindlasti ei tohi hanguda terve leht meie koodi pärast.
 * Interoperability - peab töötama ka siis kui backend muutub
 * Maintainability - konfimine ei võta üle 5min (välja arvatud aeg, mis kulub enda poest kõigi vajalike selectorite leidmiseks).
-* Performance - Info kättesaamine ja kuvamine peab toimuma 3 seki jooksul. Lehe laadimiskiirus ei tohi aeglustuda meie pärast. Kraapima umbes 4 tunniga 10k toodet
+* ~~Performance - Info kättesaamine ja kuvamine peab toimuma 3 seki jooksul. Lehe laadimiskiirus ei tohi aeglustuda meie pärast. Kraapima umbes 4 tunniga 10k toodet~~
 * Platform compatibility -  peaks töötama 90% enamlevinud brauserites
-* Throughput - peab suutma samaaegselt töödelda viit eventi
+* ~~Throughput - peab suutma samaaegselt töödelda viit eventi~~
 * Integration w/ API - api urlist peab piisama, et saaks suhelda serveriga ja saata/kätte saada infot
