@@ -31,3 +31,4 @@ Meetings with customer:
 * 21.11 2h
 
 [Release notes](https://github.com/stacc-dasso/Javascript-Adapter/wiki/4.-iteratsiooni-versioonim%C3%A4rkmed)
+[NFR testing](https://github.com/stacc-dasso/Javascript-Adapter/wiki/Mittefunktsionaalsete-n%C3%B5udmiste-testimine)
