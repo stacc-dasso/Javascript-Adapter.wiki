@@ -6,10 +6,10 @@
 (https://github.com/stacc-dasso/Javascript-Adapter/issues/11)
 * Adapter peab suutma suhelda STACCi soovituste APIga, seejuures peavad olema vastavad handlerid. [UC1](https://github.com/stacc-dasso/Javascript-Adapter/wiki/UC1:-S%C3%BCndmuse-k%C3%A4sitlemine-ja-APIsse-saatmine)  
 * STACCi töötaja peab saama koodi konfigureerida kindla kliendi vajaduste ja veebilehe ülesehituse järgi.
-* Logimine - vigade logimine, erinevad vigade levelid.  
+* Logimine - vigade logimine, erinevad vigade levelid. (See nõudmine lahendatud ühel juhul - kui tekib probleem requesti saatmisega serverisse, siis hiljem logitakse see viga).  
 (https://github.com/stacc-dasso/Javascript-Adapter/issues/16)
-* Adminil peaks olema eraldi javascripti jupike kus on võimalik adapter disable’ida mingi valikuga, nt API päringuga ja kasutaja jaoks cookie’dega.
-* Veebipoe admin saab väikse personaalse koodijupi enda veebilehe koodi panna ning skript ise tõmbab kõik muu vajaliku  
+* ~~Adminil peaks olema eraldi javascripti jupike kus on võimalik adapter disable’ida mingi valikuga, nt API päringuga ja kasutaja jaoks cookie’dega.~~ (See nõudmine jääb ajapuudusel tegemata).
+* ~~Veebipoe admin saab väikse personaalse koodijupi enda veebilehe koodi panna ning skript ise tõmbab kõik muu vajaliku.~~ (See nõudmine jääb ajapuudusel tegemata).  
 (https://github.com/stacc-dasso/Javascript-Adapter/issues/7)
 * Kui päringu API-sse saatmisel API ei vasta, siis saatmisel olev sündmus pannakse järjekorda ning ühenduse taasloomisel üritatakse see ära saata [UC1](https://github.com/stacc-dasso/Javascript-Adapter/wiki/UC1:-S%C3%BCndmuse-k%C3%A4sitlemine-ja-APIsse-saatmine)  
 
