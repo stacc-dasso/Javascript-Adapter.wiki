@@ -46,6 +46,6 @@ https://github.com/stacc-dasso/Javascript-Adapter/issues/10
 * Interoperability - peab töötama ka siis kui backend muutub
 * Maintainability - konfimine ei võta üle 5min (välja arvatud aeg, mis kulub enda poest kõigi vajalike selectorite leidmiseks).
 * Performance - Info kättesaamine ja kuvamine peab toimuma 3 seki jooksul. Lehe laadimiskiirus ei tohi aeglustuda meie pärast. Kraapima umbes 4 tunniga 10k toodet
-* Platform compatibility -  peaks töötama 90% brauserites
+* Platform compatibility -  peaks töötama 90% enamlevinud brauserites
 * Throughput - peab suutma samaaegselt töödelda viit eventi
 * Integration w/ API - api urlist peab piisama, et saaks suhelda serveriga ja saata/kätte saada infot
